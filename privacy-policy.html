@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla Privacy / Privacy Policy — Telemetry PRO</title>
+  <style>
+    /* Telemetry PRO v3.1.4 — True OLED Piano-Black & Audi Sport Rosso Theme (By Pitty) */
+    :root {
+      --oled-black: #000000;
+      --obs-panel: #06080c;
+      --obs-card: #0a0d13;
+      --obs-inner: #10141d;
+      --obs-btn: #0e121a;
+      --obs-btn-hi: #161c28;
+      --border-subtle: rgba(255, 255, 255, 0.10);
+      --border-hi: rgba(255, 255, 255, 0.22);
+      --audi-red: #ee1636;
+      --audi-red-core: #e6162c;
+      --audi-red-soft: #ff5266;
+      --audi-crimson: #840e20;
+      --audi-red-glow: rgba(238, 22, 54, 0.16);
+      --audi-red-border: rgba(238, 22, 54, 0.48);
+      --green-ok: #22d36b;
+      --text-white: #fafcff;
+      --text-sec: #b0bcce;
+      --text-muted: #7a8698;
+      --ring-silver: #ccd4e0;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--oled-black);
+      background-image:
+        radial-gradient(ellipse 900px 420px at 50% -120px, rgba(238, 22, 54, 0.18), transparent 72%),
+        radial-gradient(ellipse 640px 280px at 85% 15%, rgba(132, 14, 32, 0.14), transparent 70%);
+      background-attachment: fixed;
+      color: var(--text-white);
+      line-height: 1.68;
+      padding: 28px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    /* Top OLED Obsidian Header Card */
+    header {
+      background: linear-gradient(180deg, rgba(16, 20, 29, 0.94) 0%, rgba(8, 10, 14, 0.98) 100%);
+      border: 1px solid var(--border-hi);
+      border-top: 3px solid var(--audi-red);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 22px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.85), 0 0 36px rgba(238, 22, 54, 0.09);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(238, 22, 54, 0.55), transparent);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-width: 0;
+    }
+
+    .logo-badge {
+      width: 56px;
+      height: 56px;
+      flex: 0 0 56px;
+      border-radius: 50%;
+      background: #000000;
+      border: 1.5px solid var(--audi-red-border);
+      box-shadow: 0 0 18px rgba(238, 22, 54, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .logo-badge svg {
+      width: 54px;
+      height: 54px;
+      display: block;
+    }
+
+    .title-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.52rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--text-white);
+    }
+
+    .pitty-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--obs-btn-hi);
+      border: 1px solid var(--border-hi);
+      color: var(--ring-silver);
+      font-size: 0.76rem;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 0.03em;
+    }
+
+    .meta {
+      margin-top: 6px;
+      color: var(--text-sec);
+      font-size: 0.88rem;
+    }
+
+    .meta strong { color: var(--text-white); }
+
+    .lang-nav {
+      display: flex;
+      gap: 8px;
+    }
+
+    .lang-nav a {
+      text-decoration: none;
+      color: var(--text-white);
+      background: var(--obs-btn);
+      border: 1px solid var(--audi-red-border);
+      border-radius: 10px;
+      padding: 8px 15px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      transition: background 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .lang-nav a:hover {
+      background: linear-gradient(180deg, var(--audi-red) 0%, var(--audi-crimson) 100%);
+      border-color: var(--audi-red-soft);
+      box-shadow: 0 0 18px rgba(238, 22, 54, 0.35);
+    }
+
+    /* Main Obsidian Sections */
+    section {
+      background: linear-gradient(180deg, rgba(13, 17, 24, 0.96) 0%, rgba(7, 9, 13, 0.98) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 26px;
+      margin-bottom: 22px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.72);
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: 1.22rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--text-white);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 12px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 20px;
+      border-radius: 2px;
+      background: linear-gradient(180deg, var(--audi-red-soft) 0%, var(--audi-red) 60%, var(--audi-crimson) 100%);
+      box-shadow: 0 0 10px rgba(238, 22, 54, 0.65);
+    }
+
+    h3 {
+      margin: 20px 0 7px;
+      font-size: 1.0rem;
+      font-weight: 700;
+      color: var(--audi-red-soft);
+      letter-spacing: 0.01em;
+    }
+
+    p, li {
+      color: var(--text-sec);
+      font-size: 0.95rem;
+    }
+
+    p strong, li strong {
+      color: var(--text-white);
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li::marker {
+      color: var(--audi-red);
+    }
+
+    .highlight {
+      background: var(--obs-inner);
+      border: 1px solid var(--audi-red-border);
+      border-left: 4px solid var(--audi-red);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0 18px;
+      color: var(--text-white);
+      box-shadow: inset 0 0 24px rgba(238, 22, 54, 0.07);
+    }
+
+    .highlight strong {
+      color: var(--audi-red-soft);
+    }
+
+    .badge-local {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 8px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(34, 211, 107, 0.12);
+      border: 1px solid rgba(34, 211, 107, 0.38);
+      color: var(--green-ok);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    code {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.10);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.86em;
+      color: var(--ring-silver);
+    }
+
+    a {
+      color: var(--audi-red-soft);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(255, 82, 102, 0.35);
+    }
+
+    a:hover {
+      color: #ffffff;
+      border-bottom-color: var(--audi-red);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.84rem;
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    @media (max-width: 600px) {
+      body { padding: 14px 10px 44px; }
+      header, section { padding: 18px 16px; border-radius: 14px; }
+      h1 { font-size: 1.28rem; }
+      h2 { font-size: 1.06rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="brand-left">
+          <div class="logo-badge" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+              <rect width="1024" height="1024" fill="#000000"/>
+              <path d="M 297.5 692.0 A 280 280 0 1 1 710.0 314.0" fill="none" stroke="#FFFFFF" stroke-width="68" stroke-linecap="round"/>
+              <path d="M 710.0 314.0 A 280 280 0 0 1 726.5 692.0" fill="none" stroke="#EE1636" stroke-width="68" stroke-linecap="round"/>
+              <line x1="512" y1="512" x2="660.5" y2="363.5" stroke="#EE1636" stroke-width="46" stroke-linecap="round"/>
+              <circle cx="512" cy="512" r="52" fill="#FFFFFF"/>
+              <polyline points="335,738 408,738 428,702 448,738 474,738" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="474,738 502,622 528,828 552,708" fill="none" stroke="#EE1636" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+              <polyline points="552,708 572,738 689,738" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <div class="title-row">
+              <h1>Telemetry PRO — Privacy Policy</h1>
+              <span class="pitty-pill">by Pitty</span>
+            </div>
+            <div class="meta">
+              Applicazione / App: <strong>Telemetry PRO</strong> (<code>it.telemetrypro.motoreopf.auto</code>)<br />
+              Ultimo aggiornamento / Last updated: <strong>29 Dicembre 2026 / December 29, 2026</strong>
+            </div>
+          </div>
+        </div>
+        <nav class="lang-nav" aria-label="Language">
+          <a href="#italiano">Italiano</a>
+          <a href="#english">English</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ==================== ITALIANO ==================== -->
+    <section id="italiano" lang="it">
+      <h2>Informativa sulla Privacy (Italiano)</h2>
+
+      <div class="highlight">
+        <strong>In sintesi:</strong> Telemetry PRO non richiede la creazione di un account, non utilizza tracker pubblicitari e non raccoglie né invia dati personali identificativi sui server dello sviluppatore. Tutti i dati diagnostici del veicolo restano elaborati esclusivamente in locale sul dispositivo dell'utente.
+        <div><span class="badge-local">● 100% Elaborazione Locale · Zero Server Remoti</span></div>
+      </div>
+
+      <h3>1. Titolare del trattamento e contatti</h3>
+      <p>
+        La presente Informativa sulla Privacy si applica esclusivamente all'applicazione mobile e Android Auto <strong>Telemetry PRO</strong> (<code>it.telemetrypro.motoreopf.auto</code>). Per qualsiasi domanda relativa alla privacy o all'esercizio dei propri diritti, è possibile contattare lo sviluppatore all'indirizzo email: <a href="mailto:retrovagfit@gmail.com">retrovagfit@gmail.com</a>.
+      </p>
+
+      <h3>2. Tipologie di dati trattati (elaborazione locale sul dispositivo)</h3>
+      <ul>
+        <li><strong>Dati Telemetrici e Diagnostici del Veicolo (OBD-II / UDS):</strong> parametri letti in tempo reale dalla centralina del veicolo tramite adattatore OBD2 Bluetooth o Wi-Fi (es. giri motore, potenza, coppia, temperature, stato filtri DPF/OPF, stato celle batteria HV, codici errore DTC). Tali dati vengono visualizzati in tempo reale e gli eventuali file CSV o JSON (log Dyno, log batteria o report diagnostici) sono salvati esclusivamente nella memoria locale del dispositivo ed esportati/condivisi solo su esplicita azione volontaria dell'utente.</li>
+        <li><strong>Verifica offline del codice di attivazione (VIN):</strong> il numero di telaio (VIN) eventualmente letto dalla centralina per verificare l'abilitazione del codice di attivazione <code>TP1</code> viene controllato interamente in locale offline sul dispositivo e non viene mai inviato a server esterni.</li>
+        <li><strong>Preferenze dell'app:</strong> lingua, tema grafico, layout personalizzato dei widget, profilo motore e indirizzo MAC dell'adattatore Bluetooth scelto sono salvati solo nelle preferenze locali del dispositivo.</li>
+        <li><strong>Nessun dato personale raccolto dallo sviluppatore:</strong> l'app non richiede registrazione, non accede a contatti, fotocamera, microfono, foto o posizione GPS dell'utente.</li>
+      </ul>
+
+      <h3>3. Permessi di sistema utilizzati</h3>
+      <ul>
+        <li><strong>Bluetooth (<code>BLUETOOTH_CONNECT</code>, <code>BLUETOOTH_SCAN</code> e <code>ACCESS_FINE_LOCATION</code> solo su Android 11 o precedenti):</strong> utilizzati esclusivamente per individuare e collegarsi agli adattatori diagnostici OBD-II Bluetooth (SPP / BLE 4.0) associati dall'utente. L'app non raccoglie, memorizza né trasmette coordinate GPS o posizione geografica.</li>
+        <li><strong>Rete locale (<code>INTERNET</code>):</strong> utilizzata esclusivamente per stabilire connessioni TCP locali verso adattatori diagnostici OBD-II Wi-Fi (es. <code>192.168.0.10:35000</code>). L'app non trasmette dati telemetrici a server remoti.</li>
+        <li><strong>Android Auto (<code>CarAppService</code>):</strong> utilizzato esclusivamente per proiettare localmente i dati telemetrici sullo schermo compatibile del veicolo.</li>
+      </ul>
+
+      <h3>4. Condivisione dei dati e categorie di terze parti</h3>
+      <p>
+        Lo sviluppatore non vende, non cede e non condivide dati personali o telemetrici con reti pubblicitarie, broker di dati o terze parti commerciali. Le uniche categorie di servizi di terze parti coinvolte nell'ecosistema di distribuzione sono:
+      </p>
+      <ul>
+        <li><strong>Fornitori di piattaforma e sistemi operativi (Google Play Services / Apple App Store):</strong> possono raccogliere autonomamente crash log anonimi e statistiche tecniche di stabilità del sistema secondo le impostazioni di privacy del dispositivo e le rispettive informative.</li>
+        <li><strong>Store di distribuzione e fatturazione (Google Play Store / Apple App Store):</strong> eventuali acquisti in-app o acquisti dell'applicazione sono gestiti integralmente dagli store secondo le loro politiche sulla privacy e sicurezza dei pagamenti.</li>
+      </ul>
+
+      <h3>5. Conservazione, sicurezza ed eliminazione dei dati</h3>
+      <p>
+        Poiché Telemetry PRO non mantiene server remoti né database cloud di dati utente, l'utente mantiene il pieno controllo dei propri dati direttamente sul dispositivo. È possibile eliminare in qualsiasi momento tutte le preferenze, il codice di attivazione salvato e i file CSV/JSON esportati tramite l'apposita funzione di ripristino, l'eliminazione manuale dei file o disinstallando l'applicazione.
+      </p>
+
+      <h3>6. Tutela dei minori</h3>
+      <p>
+        Telemetry PRO è un'applicazione tecnica destinata a conducenti e proprietari di veicoli maggiorenni (18+) e non è rivolta a bambini di età inferiore ai 13 anni (o età equivalente prevista dalla normativa locale). L'app non raccoglie consapevolmente dati personali di minori.
+      </p>
+
+      <h3>7. Note legali e indipendenza dai marchi</h3>
+      <p>
+        Telemetry PRO è un'applicazione software indipendente e non è affiliata, associata, autorizzata, approvata o ufficialmente collegata a Volkswagen AG, Audi AG, SEAT S.A., Škoda Auto a.s. o a qualsiasi altra casa automobilistica. Tutti i marchi citati appartengono ai rispettivi proprietari e sono utilizzati esclusivamente a scopo descrittivo di compatibilità tecnica.
+      </p>
+
+      <h3>8. Modifiche alla presente informativa</h3>
+      <p>
+        Eventuali aggiornamenti alla presente Informativa sulla Privacy saranno pubblicati su questa pagina web aggiornando la data di revisione in alto.
+      </p>
+    </section>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <section id="english" lang="en">
+      <h2>Privacy Policy (English)</h2>
+
+      <div class="highlight">
+        <strong>Summary:</strong> Telemetry PRO does not require account creation, does not include advertising trackers, and does not collect or transmit personally identifiable data to developer servers. All vehicle diagnostic data is processed strictly locally on your device.
+        <div><span class="badge-local">● 100% Local Processing · Zero Remote Servers</span></div>
+      </div>
+
+      <h3>1. Data Controller &amp; Contact Information</h3>
+      <p>
+        This Privacy Policy applies specifically to the mobile and Android Auto application <strong>Telemetry PRO</strong> (<code>it.telemetrypro.motoreopf.auto</code>). For any privacy questions or requests, please contact the developer at: <a href="mailto:retrovagfit@gmail.com">retrovagfit@gmail.com</a>.
+      </p>
+
+      <h3>2. Data Processed Locally on the Device</h3>
+      <ul>
+        <li><strong>Vehicle Telemetry and Diagnostic Data (OBD-II / UDS):</strong> live sensor readings retrieved from the vehicle's Electronic Control Unit (ECU) via a user-supplied Bluetooth or Wi-Fi OBD2 adapter (such as RPM, power, torque, temperatures, DPF/OPF filter status, HV battery cell health, and DTC fault codes). Data is processed locally in real time; any CSV/JSON log files are stored strictly locally on the device and are only exported or shared upon explicit user action.</li>
+        <li><strong>Offline Activation Verification (VIN):</strong> if a Vehicle Identification Number (VIN) is read from the vehicle ECU to validate a <code>TP1</code> activation code, verification occurs 100% locally offline on the device and the VIN is never uploaded to external servers.</li>
+        <li><strong>App Preferences:</strong> language, visual theme, widget layout, selected engine profile, and paired OBD adapter address are stored solely in local device preferences.</li>
+        <li><strong>No Personal Data Collected by Developer:</strong> Telemetry PRO does not require an account and does not access contacts, camera, microphone, photos, or GPS location.</li>
+      </ul>
+
+      <h3>3. System Permissions Used</h3>
+      <ul>
+        <li><strong>Bluetooth (<code>BLUETOOTH_CONNECT</code>, <code>BLUETOOTH_SCAN</code>, and <code>ACCESS_FINE_LOCATION</code> on Android 11 or lower only):</strong> used solely to connect to paired Bluetooth OBD-II diagnostic adapters (SPP / BLE 4.0). The app never collects, stores, or transmits GPS coordinates or physical location.</li>
+        <li><strong>Local Network (<code>INTERNET</code>):</strong> used solely to open local TCP socket connections to Wi-Fi OBD-II adapters (e.g. <code>192.168.0.10:35000</code>). No telemetry data is transmitted to remote developer servers.</li>
+        <li><strong>Android Auto (<code>CarAppService</code>):</strong> used strictly to project live vehicle telemetry locally to compatible in-car infotainment displays.</li>
+      </ul>
+
+      <h3>4. Data Sharing &amp; Third-Party Categories</h3>
+      <p>
+        The developer does not sell, rent, or share personal or vehicle data with advertisers, analytics brokers, or third parties. The only third-party service categories involved in app distribution are:
+      </p>
+      <ul>
+        <li><strong>Platform &amp; OS Providers (Google Play Services / Apple App Store):</strong> may collect anonymous system crash logs and stability diagnostics according to your device settings and their respective privacy policies.</li>
+        <li><strong>App Distribution &amp; Billing Stores (Google Play Store / Apple App Store):</strong> any app purchases or in-app purchases are processed entirely by the respective app stores under their own privacy and security policies.</li>
+      </ul>
+
+      <h3>5. Data Retention &amp; Deletion</h3>
+      <p>
+        Because Telemetry PRO does not operate cloud servers or store user data externally, you retain full control of all local data on your device. You may delete all saved preferences, activation codes, and locally exported CSV/JSON logs at any time by resetting app settings, deleting files, or uninstalling the application.
+      </p>
+
+      <h3>6. Children's Privacy</h3>
+      <p>
+        Telemetry PRO is a technical automotive utility intended for adult drivers and vehicle owners (18+) and is not directed at children under 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly collect personal information from children.
+      </p>
+
+      <h3>7. Independent Software Disclaimer</h3>
+      <p>
+        Telemetry PRO is an independent software application and is not affiliated with, associated with, authorized, endorsed by, or officially connected with Volkswagen AG, Audi AG, SEAT S.A., Škoda Auto a.s., or any other vehicle manufacturer. All trademarks belong to their respective owners and are used solely to describe technical vehicle compatibility.
+      </p>
+
+      <h3>8. Policy Updates</h3>
+      <p>
+        Any future changes to this Privacy Policy will be published directly on this web page with an updated revision date at the top.
+      </p>
+    </section>
+
+    <footer>
+      © 2026 <strong>Telemetry PRO</strong> · by Pitty · Contact: <a href="mailto:retrovagfit@gmail.com">retrovagfit@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
