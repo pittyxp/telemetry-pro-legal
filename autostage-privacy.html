@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla Privacy / Privacy Policy — AutoStage</title>
+  <style>
+    :root {
+      --oled-black: #000000;
+      --obs-card: #0c0f15;
+      --obs-inner: #10141d;
+      --border-subtle: rgba(255, 255, 255, 0.10);
+      --audi-red: #ee1636;
+      --audi-red-soft: #ff5266;
+      --accent-cyan: #00c2ff;
+      --green-ok: #22d36b;
+      --text-white: #fafcff;
+      --text-sec: #b0bcce;
+      --text-muted: #7a8698;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--oled-black);
+      color: var(--text-white);
+      line-height: 1.65;
+      padding: 28px 16px 64px;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; }
+    header, section {
+      background: var(--obs-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+    }
+    header { border-top: 3px solid var(--audi-red); }
+    h1 { margin: 0 0 6px; font-size: 1.5rem; }
+    h2 {
+      margin: 0 0 14px; font-size: 1.15rem; text-transform: uppercase;
+      border-bottom: 1px solid var(--border-subtle); padding-bottom: 10px;
+      color: var(--accent-cyan);
+    }
+    h3 { margin: 18px 0 6px; font-size: 1rem; color: var(--audi-red-soft); }
+    p, li { color: var(--text-sec); font-size: 0.95rem; }
+    strong { color: var(--text-white); }
+    code {
+      background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 6px;
+      color: #d6dfec; font-size: 0.88em;
+    }
+    .highlight {
+      background: var(--obs-inner);
+      border-left: 4px solid var(--audi-red);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 12px 0 16px;
+    }
+    .badge {
+      display: inline-block; margin-top: 8px; padding: 4px 10px; border-radius: 999px;
+      background: rgba(34,211,107,0.12); border: 1px solid rgba(34,211,107,0.38);
+      color: var(--green-ok); font-size: 0.78rem; font-weight: 700;
+    }
+    a { color: var(--accent-cyan); text-decoration: none; }
+    footer { text-align: center; color: var(--text-muted); font-size: 0.84rem; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>AutoStage — Privacy Policy</h1>
+      <p>
+        Applicazione / App: <strong>AutoStage</strong> (<code>it.autostage.parkedmedia</code>)<br />
+        Ultimo aggiornamento / Last updated: <strong>1 Gennaio 2027 / January 1, 2027</strong>
+      </p>
+    </header>
+
+    <section id="italiano" lang="it">
+      <h2>Informativa sulla Privacy (Italiano)</h2>
+      <div class="highlight">
+        <strong>In sintesi:</strong> AutoStage non richiede un account proprietario, non include SDK pubblicitari né tracker di terze parti e non raccoglie né invia dati personali ai server dello sviluppatore. Segnalibri, playlist M3U, preferenze e posizioni di riproduzione restano salvati esclusivamente in locale sul dispositivo.
+        <div><span class="badge">● Elaborazione 100% Locale · Zero Server Sviluppatore</span></div>
+      </div>
+
+      <h3>1. Titolare e contatti</h3>
+      <p>
+        La presente informativa si applica all'app Android <strong>AutoStage</strong> (<code>it.autostage.parkedmedia</code>).
+        Per richieste o informazioni sulla privacy: <a href="mailto:retrovagfit@gmail.com">retrovagfit@gmail.com</a>.
+      </p>
+
+      <h3>2. Dati trattati in locale</h3>
+      <ul>
+        <li><strong>Preferenze e segnalibri:</strong> tema grafico, segnalibri web aggiunti dall'utente, URL di server multimediali locali/personali, playlist M3U importate e posizione di ripresa dei video sono archiviati esclusivamente nella memoria locale del dispositivo (<code>SharedPreferences</code>).</li>
+        <li><strong>File video locali:</strong> l'eventuale accesso alla libreria video locale (<code>READ_MEDIA_VIDEO</code> / selettore file di sistema) avviene solo su richiesta dell'utente per riprodurre localmente i file sul dispositivo. Nessun file viene caricato online.</li>
+        <li><strong>Contenuti web di terze parti:</strong> quando l'utente sceglie volontariamente di visitare portali web esterni (es. YouTube, Vimeo, Twitch, RaiPlay o server personali) tramite la WebView integrata, tali siti web trattano i dati di navigazione e gli eventuali cookie di accesso direttamente secondo le rispettive informative sulla privacy.</li>
+      </ul>
+
+      <h3>3. Permessi utilizzati</h3>
+      <ul>
+        <li><code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>: per caricare portali web e flussi video (HLS, DASH, MP4, RTSP) scelti dall'utente.</li>
+        <li><code>READ_MEDIA_VIDEO</code> (o <code>READ_EXTERNAL_STORAGE</code> su Android 12 e precedenti): opzionale, utilizzato esclusivamente per elencare e riprodurre i video locali scelti dall'utente.</li>
+      </ul>
+
+      <h3>4. Conservazione ed eliminazione</h3>
+      <p>
+        Lo sviluppatore non conserva alcun dato utente su server remoti. Puoi cancellare in ogni momento cache, preferenze, segnalibri e cronologia di ripresa dalle impostazioni dell'app o disinstallando AutoStage.
+      </p>
+
+      <h3>5. Minori e sicurezza</h3>
+      <p>
+        AutoStage è destinata a utenti maggiorenni (18+) ed è progettata per la visione di contenuti video esclusivamente a veicolo fermo/parcheggiato.
+      </p>
+    </section>
+
+    <section id="english" lang="en">
+      <h2>Privacy Policy (English)</h2>
+      <div class="highlight">
+        <strong>Summary:</strong> AutoStage does not require a proprietary account, contains no advertising SDKs or analytics trackers, and does not collect or transmit personal data to developer servers. Bookmarks, M3U playlists, preferences, and playback resume positions remain stored strictly locally on your device.
+        <div><span class="badge">● 100% Local Storage · Zero Developer Servers</span></div>
+      </div>
+
+      <h3>1. Developer Contact</h3>
+      <p>
+        This Privacy Policy applies to the Android application <strong>AutoStage</strong> (<code>it.autostage.parkedmedia</code>).
+        Contact: <a href="mailto:retrovagfit@gmail.com">retrovagfit@gmail.com</a>.
+      </p>
+
+      <h3>2. Local Data &amp; Third-Party Web Content</h3>
+      <ul>
+        <li><strong>Local Preferences:</strong> UI theme, user bookmarks, personal media server URLs, imported M3U lists, and playback resume positions are stored solely on-device.</li>
+        <li><strong>Local Videos:</strong> optional access to local device videos (<code>READ_MEDIA_VIDEO</code> / system document picker) is used exclusively for local playback.</li>
+        <li><strong>Third-Party Websites:</strong> when the user chooses to open external video websites in the built-in WebView, those websites operate under their own privacy policies and cookie practices.</li>
+      </ul>
+
+      <h3>3. Data Retention &amp; Audience</h3>
+      <p>
+        The developer stores no user data remotely. You can clear all local data at any time via app settings or by uninstalling the app. AutoStage is intended for adult users (18+) and parked-vehicle use only.
+      </p>
+    </section>
+
+    <footer>
+      © 2027 <strong>AutoStage</strong> · by Pitty · <a href="mailto:retrovagfit@gmail.com">retrovagfit@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
